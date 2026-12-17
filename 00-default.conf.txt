@@ -1,0 +1,15 @@
+<VirtualHost _default_:80>
+    DocumentRoot "C:/laragon/www"
+    <Directory "C:/laragon/www">
+        AllowOverride All
+        Require all granted
+    </Directory>
+</VirtualHost>
+
+
+Pengingat Penting Saat Ngoding Lagi:
+
+Karena tadi Anda menjalankan php artisan optimize, Laravel menyimpan cache tampilan dan rute. Jika nanti Anda mengedit kode .blade.php atau routes/web.php lagi, jalankan perintah ini di terminal folder DISIT agar perubahannya langsung muncul:
+bash
+php artisan optimize:clear
+Gunakan kode dengan hati-hati.
