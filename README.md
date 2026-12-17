@@ -85,5 +85,5 @@ Buka browser dan akses alamat: **`http://127.0.0.1:8000`**
 
 ---
 
-## 👥 Tim Pengembang
+## Tim Pengembang
 Proyek *Capstone* Pengembangan Aplikasi Web — **Kelompok DISIT.ID**
