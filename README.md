@@ -39,7 +39,7 @@ Ikuti langkah-langkah berikut untuk menjalankan proyek ini di komputer lokal And
 
 ### 1. Clone Repositori
 ```bash
-git clone https://github.com
+git clone https://github.com/derykian
 cd DISIT-ID
 ```
 
